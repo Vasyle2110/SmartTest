@@ -1,0 +1,18 @@
+version: 1
+question_type: alphabeta
+
+difficulty_params:
+  easy:
+    depth: 3         # frunze = 2^3 = 8
+    leaf_min: -5
+    leaf_max: 9
+
+  medium:
+    depth: 4         # frunze = 16
+    leaf_min: -8
+    leaf_max: 12
+
+  hard:
+    depth: 5         # frunze = 32
+    leaf_min: -10
+    leaf_max: 15

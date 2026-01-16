@@ -1,0 +1,24 @@
+version: 1
+question_type: nash_pure
+
+difficulty_params:
+  easy:
+    rows: 2
+    cols: 2
+    payoff_min: -3
+    payoff_max: 5
+    ensure_equilibrium: true   # garantăm cel puțin un Nash pur
+
+  medium:
+    rows: 3
+    cols: 3
+    payoff_min: -5
+    payoff_max: 8
+    ensure_equilibrium: true   # încă garantăm, e mai prietenos
+
+  hard:
+    rows: 3
+    cols: 4
+    payoff_min: -8
+    payoff_max: 10
+    ensure_equilibrium: false  # uneori există, uneori nu (realist)

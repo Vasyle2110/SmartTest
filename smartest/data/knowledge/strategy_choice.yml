@@ -1,0 +1,97 @@
+version: 1
+question_type: strategy_choice
+
+problems:
+  - id: n_queens
+    name: n-queens
+    recommended_strategy: >
+      Model the problem as a constraint satisfaction problem (CSP). Solve it using
+      backtracking search with ordering heuristics such as the minimum remaining values
+      (MRV) heuristic to select the next variable. Apply forward checking and arc
+      consistency to prune inconsistent values from the domains of unassigned variables.
+      For larger N, use a local search method like min-conflicts to quickly find a solution.
+    keywords:
+      - csp
+      - backtracking
+      - mrv
+      - forward checking
+      - arc consistency
+      - min-conflicts
+      - heuristic
+    keyword_aliases:
+      arc consistency: ["ac-3", "ac3", "arc-consistency"]
+      min-conflicts: ["minconflicts", "min conflicts"]
+    difficulty_params:
+      easy: { n_min: 4, n_max: 6 }
+      medium: { n_min: 6, n_max: 8 }
+      hard: { n_min: 8, n_max: 12 }
+
+  - id: generalized_hanoi
+    name: generalized Hanoi
+    recommended_strategy: >
+      Represent the puzzle as a state-based search problem. Use an informed search
+      algorithm such as A* or IDA* with an admissible heuristic (e.g., number of discs on
+      the goal peg or sum of peg indices) to guide the search. For small instances,
+      depth-first search or iterative deepening may suffice; for larger instances,
+      heuristic search reduces the explored state space.
+    keywords:
+      - state-based
+      - search
+      - heuristic
+      - a*
+      - ida*
+      - informed
+      - peg
+    keyword_aliases:
+      a*: ["a star", "astar", "a-star"]
+      ida*: ["ida star", "idastar", "ida-star"]
+      state-based: ["state based", "state-space", "state space"]
+    difficulty_params:
+      easy: { discs_min: 3, discs_max: 4, pegs_min: 3, pegs_max: 3 }
+      medium: { discs_min: 4, discs_max: 6, pegs_min: 3, pegs_max: 4 }
+      hard: { discs_min: 6, discs_max: 8, pegs_min: 4, pegs_max: 4 }
+
+  - id: graph_coloring
+    name: graph coloring
+    recommended_strategy: >
+      Formulate graph coloring as a CSP. Use backtracking search with the minimum
+      remaining values (MRV) heuristic to select the next vertex. Apply forward checking
+      and arc consistency to remove inconsistent color assignments early. For larger
+      graphs, local search methods like min-conflicts often find a valid coloring quickly.
+    keywords:
+      - csp
+      - backtracking
+      - mrv
+      - forward checking
+      - arc consistency
+      - min-conflicts
+      - graph
+    keyword_aliases:
+      arc consistency: ["ac-3", "ac3", "arc-consistency"]
+      min-conflicts: ["minconflicts", "min conflicts"]
+    difficulty_params:
+      easy: { vertices_min: 5, vertices_max: 7, colors_min: 3, colors_max: 3 }
+      medium: { vertices_min: 7, vertices_max: 9, colors_min: 3, colors_max: 4 }
+      hard: { vertices_min: 10, vertices_max: 14, colors_min: 3, colors_max: 4 }
+
+  - id: knights_tour
+    name: knight’s tour
+    recommended_strategy: >
+      Model the knight’s tour as a search on the chessboard graph. Use depth-first search
+      (DFS) with backtracking guided by Warnsdorff's heuristic (always move to the square
+      with the fewest onward moves). Alternative informed approaches include greedy best-first
+      search based on the number of onward moves / reachable unvisited squares.
+    keywords:
+      - dfs
+      - backtracking
+      - heuristic
+      - warnsdorff
+      - greedy
+      - search
+    keyword_aliases:
+      dfs: ["depth-first", "depth first", "depthfirst"]
+      warnsdorff: ["warnsdorff's", "warnsdorff heuristic", "warnsdorff’s"]
+    difficulty_params:
+      easy: { size_min: 5, size_max: 6 }
+      medium: { size_min: 6, size_max: 7 }
+      hard: { size_min: 7, size_max: 8 }

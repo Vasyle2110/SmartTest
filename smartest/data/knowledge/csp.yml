@@ -1,0 +1,33 @@
+version: 1
+question_type: csp_step
+
+difficulty_params:
+  easy:
+    n_vars_min: 4
+    n_vars_max: 5
+    domain_min: 1
+    domain_max: 3
+    edges_min: 3
+    edges_max: 5
+    preassign_min: 1
+    preassign_max: 1
+
+  medium:
+    n_vars_min: 5
+    n_vars_max: 6
+    domain_min: 1
+    domain_max: 4
+    edges_min: 5
+    edges_max: 8
+    preassign_min: 1
+    preassign_max: 2
+
+  hard:
+    n_vars_min: 6
+    n_vars_max: 7
+    domain_min: 1
+    domain_max: 4
+    edges_min: 7
+    edges_max: 10
+    preassign_min: 2
+    preassign_max: 2
